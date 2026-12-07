@@ -1,0 +1,4 @@
+[
+  { "id": "takeoff", "title": "Takeoff", "path": "games/takeoff/", "description": "Idle clicker: train models, grow an AI lab and keep the risk in check." },
+  { "id": "crossroads-21", "title": "Crossroads 21", "path": "games/crossroads-21/", "description": "Blackjack roguelike: one long night of folk-tale cards. Bend the House Rules before dawn." }
+]

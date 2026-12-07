@@ -1,0 +1,715 @@
+{
+  "version": 1,
+  "assets": {
+    "table.planks": {
+      "file": "table-planks.png",
+      "w": 2048,
+      "h": 1280,
+      "anchor": [
+        0,
+        0
+      ],
+      "use": "top-down oak plank table, seamless tile (TilingSprite, tileScale 0.5) over the whole canvas"
+    },
+    "prop.candle": {
+      "file": "prop-candle.png",
+      "w": 320,
+      "h": 320,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "candle stub in a clay dish, seen from above (desktop left flank; the one light source)"
+    },
+    "prop.cup": {
+      "file": "prop-cup.png",
+      "w": 256,
+      "h": 256,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "stoneware cup of cider, seen from above (desktop right flank)"
+    },
+    "card.back": {
+      "file": "card-back.png",
+      "w": 375,
+      "h": 525,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "back of every card"
+    },
+    "card.face": {
+      "file": "card-face.png",
+      "w": 375,
+      "h": 525,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "blank parchment card body (rank, pips, busts drawn on top)"
+    },
+    "card.face-temp": {
+      "file": "card-face-temp.png",
+      "w": 375,
+      "h": 525,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "Mother Mire's temporary card body"
+    },
+    "mark.moon": {
+      "file": "mark-moon.png",
+      "w": 80,
+      "h": 80,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "moon mark badge, top-right of a marked card"
+    },
+    "mark.candle": {
+      "file": "mark-candle.png",
+      "w": 80,
+      "h": 80,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "candle mark badge, top-right of a marked card"
+    },
+    "suit.acorns": {
+      "file": "suit-acorns.png",
+      "w": 224,
+      "h": 224,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "pips, corner index and Ace on card faces (already coloured: ink / rose)"
+    },
+    "suit.keys": {
+      "file": "suit-keys.png",
+      "w": 224,
+      "h": 224,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "pips, corner index and Ace on card faces (already coloured: ink / rose)"
+    },
+    "suit.lanterns": {
+      "file": "suit-lanterns.png",
+      "w": 224,
+      "h": 224,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "pips, corner index and Ace on card faces (already coloured: ink / rose)"
+    },
+    "suit.roses": {
+      "file": "suit-roses.png",
+      "w": 224,
+      "h": 224,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "pips, corner index and Ace on card faces (already coloured: ink / rose)"
+    },
+    "face.knave-ink": {
+      "file": "face-knave-ink.png",
+      "w": 240,
+      "h": 336,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "bust on its own framed panel, opaque (Acorns/Keys)"
+    },
+    "face.queen-ink": {
+      "file": "face-queen-ink.png",
+      "w": 240,
+      "h": 336,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "bust on its own framed panel, opaque (Acorns/Keys)"
+    },
+    "face.king-ink": {
+      "file": "face-king-ink.png",
+      "w": 240,
+      "h": 336,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "bust on its own framed panel, opaque (Acorns/Keys)"
+    },
+    "face.knave-rose": {
+      "file": "face-knave-rose.png",
+      "w": 240,
+      "h": 336,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "bust on its own framed panel, opaque (Lanterns/Roses)"
+    },
+    "face.queen-rose": {
+      "file": "face-queen-rose.png",
+      "w": 240,
+      "h": 336,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "bust on its own framed panel, opaque (Lanterns/Roses)"
+    },
+    "face.king-rose": {
+      "file": "face-king-rose.png",
+      "w": 240,
+      "h": 336,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "bust on its own framed panel, opaque (Lanterns/Roses)"
+    },
+    "logo": {
+      "file": "logo.png",
+      "w": 1152,
+      "h": 432,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "title wordmark (IM Fell English SC, bundled)"
+    },
+    "end.dawn": {
+      "file": "end-dawn.png",
+      "w": 1024,
+      "h": 576,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "Run-won panel illustration (cover)"
+    },
+    "end.gutter": {
+      "file": "end-gutter.png",
+      "w": 1024,
+      "h": 576,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "Run-lost panel illustration (cover)"
+    },
+    "boss.fox": {
+      "file": "boss-fox.png",
+      "w": 512,
+      "h": 512,
+      "anchor": [
+        0.5,
+        0.6
+      ],
+      "use": "boss intro + dealer portrait in boss rounds + history sigil"
+    },
+    "boss.ferryman": {
+      "file": "boss-ferryman.png",
+      "w": 512,
+      "h": 512,
+      "anchor": [
+        0.5,
+        0.6
+      ],
+      "use": "boss intro + dealer portrait in boss rounds + history sigil"
+    },
+    "boss.miller": {
+      "file": "boss-miller.png",
+      "w": 512,
+      "h": 512,
+      "anchor": [
+        0.5,
+        0.6
+      ],
+      "use": "boss intro + dealer portrait in boss rounds + history sigil"
+    },
+    "boss.blackdog": {
+      "file": "boss-blackdog.png",
+      "w": 512,
+      "h": 512,
+      "anchor": [
+        0.5,
+        0.6
+      ],
+      "use": "boss intro + dealer portrait in boss rounds + history sigil"
+    },
+    "boss.widow": {
+      "file": "boss-widow.png",
+      "w": 512,
+      "h": 512,
+      "anchor": [
+        0.5,
+        0.6
+      ],
+      "use": "boss intro + dealer portrait in boss rounds + history sigil"
+    },
+    "boss.fiddler": {
+      "file": "boss-fiddler.png",
+      "w": 512,
+      "h": 512,
+      "anchor": [
+        0.5,
+        0.6
+      ],
+      "use": "boss intro + dealer portrait in boss rounds + history sigil"
+    },
+    "boss.mire": {
+      "file": "boss-mire.png",
+      "w": 512,
+      "h": 512,
+      "anchor": [
+        0.5,
+        0.6
+      ],
+      "use": "boss intro + dealer portrait in boss rounds + history sigil"
+    },
+    "boss.stranger": {
+      "file": "boss-stranger.png",
+      "w": 512,
+      "h": 512,
+      "anchor": [
+        0.5,
+        0.6
+      ],
+      "use": "boss intro + dealer portrait in boss rounds + history sigil"
+    },
+    "dealer.hooded-1": {
+      "file": "dealer-hooded-1.png",
+      "w": 512,
+      "h": 512,
+      "anchor": [
+        0.5,
+        0.6
+      ],
+      "use": "ordinary dealer portrait (round 1 of each Table)"
+    },
+    "dealer.hooded-2": {
+      "file": "dealer-hooded-2.png",
+      "w": 512,
+      "h": 512,
+      "anchor": [
+        0.5,
+        0.6
+      ],
+      "use": "ordinary dealer portrait (round 2 of each Table)"
+    },
+    "rule.long_road": {
+      "file": "rule-long_road.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.long_night": {
+      "file": "rule-long_night.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.fools_luck": {
+      "file": "rule-fools_luck.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.low_bridge": {
+      "file": "rule-low_bridge.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.five_wishes": {
+      "file": "rule-five_wishes.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.wild_sevens": {
+      "file": "rule-wild_sevens.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.heavy_crowns": {
+      "file": "rule-heavy_crowns.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.little_folk": {
+      "file": "rule-little_folk.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.second_wind": {
+      "file": "rule-second_wind.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.thrice_over": {
+      "file": "rule-thrice_over.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.twin_paths": {
+      "file": "rule-twin_paths.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.second_thought": {
+      "file": "rule-second_thought.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.bow_out": {
+      "file": "rule-bow_out.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.drowsy_dealer": {
+      "file": "rule-drowsy_dealer.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.lantern_light": {
+      "file": "rule-lantern_light.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.kind_host": {
+      "file": "rule-kind_host.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.crows_due": {
+      "file": "rule-crows_due.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.mill_wheel": {
+      "file": "rule-mill_wheel.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.fox_cunning": {
+      "file": "rule-fox_cunning.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.ferryman_oar": {
+      "file": "rule-ferryman_oar.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.miller_grist": {
+      "file": "rule-miller_grist.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.blackdog_watch": {
+      "file": "rule-blackdog_watch.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.widow_lantern": {
+      "file": "rule-widow_lantern.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.fiddler_tune": {
+      "file": "rule-fiddler_tune.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "rule.mire_gift": {
+      "file": "rule-mire_gift.png",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "vignette on House Rule cards: shop, held slots, boon pick, tooltip"
+    },
+    "charm.hare_foot": {
+      "file": "charm-hare_foot.png",
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "charm buttons and shop offer"
+    },
+    "charm.salt_circle": {
+      "file": "charm-salt_circle.png",
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "charm buttons and shop offer"
+    },
+    "charm.owl_feather": {
+      "file": "charm-owl_feather.png",
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "charm buttons and shop offer"
+    },
+    "charm.horseshoe": {
+      "file": "charm-horseshoe.png",
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "charm buttons and shop offer"
+    },
+    "sigil.fox": {
+      "file": "sigil-fox.png",
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "upcoming-boss sigil on HUD (32–64 css px), history rows"
+    },
+    "sigil.ferryman": {
+      "file": "sigil-ferryman.png",
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "upcoming-boss sigil on HUD (32–64 css px), history rows"
+    },
+    "sigil.miller": {
+      "file": "sigil-miller.png",
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "upcoming-boss sigil on HUD (32–64 css px), history rows"
+    },
+    "sigil.blackdog": {
+      "file": "sigil-blackdog.png",
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "upcoming-boss sigil on HUD (32–64 css px), history rows"
+    },
+    "sigil.widow": {
+      "file": "sigil-widow.png",
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "upcoming-boss sigil on HUD (32–64 css px), history rows"
+    },
+    "sigil.fiddler": {
+      "file": "sigil-fiddler.png",
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "upcoming-boss sigil on HUD (32–64 css px), history rows"
+    },
+    "sigil.mire": {
+      "file": "sigil-mire.png",
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "upcoming-boss sigil on HUD (32–64 css px), history rows"
+    },
+    "sigil.stranger": {
+      "file": "sigil-stranger.png",
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "upcoming-boss sigil on HUD (32–64 css px), history rows"
+    },
+    "glyph.ember": {
+      "file": "glyph-ember.png",
+      "w": 64,
+      "h": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "Embers icon in HUD, shop, tally"
+    },
+    "glyph.luck": {
+      "file": "glyph-luck.png",
+      "w": 64,
+      "h": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "Luck icon in HUD, shop, tally"
+    },
+    "fx.moth": {
+      "file": "fx-moth.png",
+      "w": 64,
+      "h": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "use": "sleeping-card badge (curse, Grudge, First Light)"
+    }
+  }
+}
